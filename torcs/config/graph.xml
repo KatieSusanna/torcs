@@ -80,6 +80,7 @@
       <attnum name="camera" val="0"/>
       <attnum name="camera head list" val="0"/>
       <attnum name="fovy-1-3" val="40"/>
+      <attnum name="fovy-0-0" val="40"/>
     </section>
 
     <section name="1">
